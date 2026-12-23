@@ -1,0 +1,7 @@
+json.env = [];
+json.env[0] = {};
+json.env[0].name = "REGION";
+json.env[0].value = "eu-west";
+json.env[1] = {};
+json.env[1].name = "LOG_LEVEL";
+json.env[1].value = "debug";

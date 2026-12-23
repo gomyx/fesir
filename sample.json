@@ -1,0 +1,3 @@
+{"service": "billing", "replicas": 3,
+ "env": [{"name": "REGION", "value": "eu-west"}, {"name": "LOG_LEVEL", "value": "debug"}],
+ "labels": {"app.kubernetes.io/name": "billing", "tier": "backend"}, "paused": false}
